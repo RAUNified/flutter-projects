@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "496510241981",
+    "project_id": "khelyo-86fdc",
+    "storage_bucket": "khelyo-86fdc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:496510241981:android:7861e21ddb31334c6afbd4",
+        "android_client_info": {
+          "package_name": "com.example.khelyo2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuh8L4lTWEfqD4wFLkk0xgOx6QQTYTWNM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
